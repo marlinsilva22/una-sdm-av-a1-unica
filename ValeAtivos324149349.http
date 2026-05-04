@@ -1,0 +1,6 @@
+@ValeAtivos324149349_HostAddress = http://localhost:5265
+
+GET {{ValeAtivos324149349_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
